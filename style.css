@@ -4,3 +4,5 @@
 
 .password-wrap{position:relative;display:block}.password-wrap input{padding-right:60px}.eye{position:absolute;right:4px;top:3px;width:46px;min-height:42px;margin:0;padding:9px;border:0;background:transparent}.eye svg{width:24px;height:24px;fill:none;stroke:#315f4d;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.group{font-size:17px;margin:24px 0 8px}.compact{width:auto;min-height:40px;font-size:14px;margin:18px auto}.privacy{font-size:13px;text-align:center}.version{display:block;margin-top:12px}button:disabled{opacity:.55;cursor:default}#education summary{cursor:pointer;font-weight:650}
 .intro{padding:10px 8px}.intro p{font-size:clamp(11px,3vw,15px);margin:0 0 5px;line-height:1.4}.intro p:last-child{margin:0}
+
+.edu-map{position:relative;width:100%}.edu-map img{display:block;width:100%;height:auto}.edu-hot{position:absolute;background:transparent;border:0;margin:0;padding:0;min-height:0;border-radius:8px}.edu-hot:focus-visible{outline:3px solid #315f4d}.edu-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.edu-nav button{font-size:13px;margin:0;padding:6px}body:has(#education:not([hidden])) main{max-width:1100px}
