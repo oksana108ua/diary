@@ -45,7 +45,7 @@ function erase(){if(confirm('Удалить все записи и пароль 
 $('new').onclick=()=>start();$('history').onclick=renderList;$('share').onclick=renderShare;$('lockNow').onclick=lock;document.querySelectorAll('.back').forEach(b=>b.onclick=()=>{if(!$('editor').hidden&&!confirm('Вернуться без сохранения изменений?'))return;$('entry').reset();$('out').value='';exportText='';show(key?'home':'lock')});
 let installPrompt=null;
 const standalone=()=>window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
-function updateInstall(){for(const id of ['install','installLocked'])$(id).hidden=standalone();if(standalone())for(const id of ['installHelp','installHelpLocked'])$(id).hidden=true}
+function updateInstall(){$('install').hidden=standalone();$('installLocked').hidden=true;if(standalone())for(const id of ['installHelp','installHelpLocked'])$(id).hidden=true}
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;updateInstall()});
 window.addEventListener('appinstalled',()=>{installPrompt=null;updateInstall();for(const id of ['install','installLocked','installHelp','installHelpLocked'])$(id).hidden=true});
 $('install').onclick=$('installLocked').onclick=async()=>{if(installPrompt){const p=installPrompt;installPrompt=null;try{await p.prompt();const result=await p.userChoice;if(result.outcome==='accepted'){$('installHelp').hidden=true;return}}catch{}}const help=$(key?'installHelp':'installHelpLocked');help.textContent=/iPhone|iPad|iPod/.test(navigator.userAgent)?'Safari: нажми «Поделиться», затем «На экран Домой».':'Открой меню браузера и выбери «Установить приложение» или «Добавить на главный экран». Если пункта нет, открой ссылку в Chrome.';help.hidden=false};updateInstall();
