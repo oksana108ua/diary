@@ -3,3 +3,5 @@ Object.assign(translations,{"Эмоции и чувства": ["Емоції т�
 const lang=localStorage.getItem("diary-language")||"ru"; const tr=s=>lang==="ru"?s:(translations[s]?.[lang==="uk"?0:1]||s);
 
 Object.assign(translations,{"Гнев": ["Гнів", "Colère"], "Подсказка": ["Підказка", "Aide"], "Твои записи конфиденциальны.": ["Твої записи конфіденційні.", "Tes notes sont confidentielles."], "Только ты решаешь, с кем ими поделиться.": ["Тільки ти вирішуєш, з ким ними поділитися.", "Toi seule décides avec qui les partager."]});
+
+Object.assign(translations,{"Эта функция будет доступна в версии Premium.":["Ця функція буде доступна у версії Premium.","Cette fonctionnalité sera disponible dans la version Premium."],"Версия 1.9 · TEST":["Версія 1.9 · TEST","Version 1.9 · TEST"]});
