@@ -31,3 +31,5 @@ header{position:relative}.info-button{position:absolute;right:0;top:0;width:38px
 .anatomy-hot{background:transparent;color:transparent;border:0}.anatomy-hot:focus-visible{outline:2px solid #315f4d}.map-label{z-index:2}
 
 .edu-remember p{white-space:pre-line}.edu-card-intro .anatomy-diagram img{max-height:none}.rich-function img{border:0;outline:0;box-shadow:none}.edu-card-page .anatomy-label{font-size:clamp(10px,2.7vw,17px)}
+
+.edu-hot{border:0}.edu-card-intro img.edu-portrait{max-height:420px;width:100%;object-fit:contain}.edu-card-intro p{white-space:pre-line}.edu-three .rich-copy strong{display:block}.edu-three .rich-copy p{margin:6px 0 0}.edu-card-page .anatomy-label:not(.anatomy-hot){font-size:clamp(7px,2.1cqw,14px)}
